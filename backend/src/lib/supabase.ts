@@ -6,5 +6,5 @@ export function createServerSupabase() {
   if (!url || !key) {
     throw new Error("SUPABASE_URL and SUPABASE_SECRET_KEY must be set");
   }
-  return createClient(url, key, { auth: { persistSession: false } });
+  return createClient(url, key, { auth: { persistSession: false }, db: { schema: "mike_legal" } });
 }
